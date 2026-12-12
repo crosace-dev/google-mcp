@@ -1,0 +1,13 @@
+{
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
+  "mcpServers": {
+    "google-search": {
+      "command": "<percorso-progetto>/.venv/Scripts/python.exe",
+      "args": ["<percorso-progetto>/server.py"],
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+      },
+      "description": "Ricerche web su Google via Gemini (grounding con Google Search), con risposta sintetizzata e citazioni delle fonti."
+    }
+  }
+}

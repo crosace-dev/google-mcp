@@ -1,0 +1,12 @@
+# Ambiente virtuale
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Segreti: mai committare il file .env reale
+.env
+
+# File temporanei
+*.log
