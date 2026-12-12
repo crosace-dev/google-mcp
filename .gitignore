@@ -10,3 +10,7 @@ __pycache__/
 
 # File temporanei
 *.log
+
+# Artefatti di build
+dist/
+*.egg-info/

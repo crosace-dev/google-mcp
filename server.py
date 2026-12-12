@@ -247,5 +247,15 @@ def google_search(query: str, model: str = "") -> GoogleSearchResult:
     )
 
 
-if __name__ == "__main__":
+def main() -> None:
+    """Avvia il server MCP su stdio.
+
+    Entry point sia per l'esecuzione diretta (``python server.py``) sia
+    per lo script console ``google-mcp`` esposto dal pacchetto (usato ad
+    esempio da ``uvx``).
+    """
     mcp.run(transport="stdio")
+
+
+if __name__ == "__main__":
+    main()

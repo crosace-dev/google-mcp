@@ -1,3 +1,7 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
 [project]
 name = "google-mcp"
 version = "0.1.0"
@@ -9,3 +13,9 @@ dependencies = [
     "google-genai>=3.9",
     "python-dotenv>=1.0",
 ]
+
+[project.scripts]
+google-mcp = "server:main"
+
+[tool.hatch.build.targets.wheel]
+include = ["server.py"]
